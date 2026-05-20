@@ -2,12 +2,8 @@
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 A modern, responsive, and robust Event Booking System built with Laravel. Manage events, book tickets, handle payments, and track attendance seamlessly.
-
-### 🚀 Live Demo
-**👉 [View Live Project on Vercel](https://event-booking-system-ebs225-jp43m77ax.vercel.app)**
 
 ## Features
 - **User Authentication:** Secure login and registration.
