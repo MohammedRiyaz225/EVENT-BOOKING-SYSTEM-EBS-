@@ -56,7 +56,7 @@
                         <div class="row g-3 mb-4">
                             <div class="col-6">
                                 <label class="form-label">Price (₹)</label>
-                                <input type="number" name="price" class="form-control form-control-dark @error('price') is-invalid @enderror" value="{{ old('price', 0) }}" min="0" step="0.01" required>
+                                <input type="number" name="price" class="form-control form-control-dark @error('price') is-invalid @enderror" value="{{ old('price') }}" min="1" step="1" required placeholder="e.g. 499">
                                 @error('price')<div class="invalid-feedback">{{ $message }}</div>@enderror
                             </div>
                             <div class="col-6">

@@ -45,7 +45,7 @@
                         <div style="font-size:.75rem;color:var(--muted)">{{ $event->time ? \Carbon\Carbon::parse($event->time)->format('h:i A') : 'N/A' }}</div>
                     </td>
                     <td style="font-weight:700;color:var(--primary)">
-                        {{ $event->price == 0 ? 'FREE' : '₹'.number_format($event->price) }}
+                        ₹{{ number_format($event->price) }}
                     </td>
                     <td>
                         <div class="progress" style="height:6px;width:100px;background:#1e1e35;margin-bottom:.3rem">

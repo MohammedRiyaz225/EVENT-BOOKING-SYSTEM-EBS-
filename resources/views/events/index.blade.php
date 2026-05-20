@@ -75,7 +75,7 @@
                             </div>
                             <div class="d-flex align-items-center justify-content-between">
                                 <span style="font-size:1.3rem;font-weight:800;color:#6c63ff">
-                                    {{ $event->price == 0 ? 'FREE' : '₹'.number_format($event->price) }}
+                                    ₹{{ number_format($event->price) }}
                                 </span>
                                 <a href="{{ route('events.show', $event->id) }}" class="btn btn-primary-custom btn-sm">View Details →</a>
                             </div>

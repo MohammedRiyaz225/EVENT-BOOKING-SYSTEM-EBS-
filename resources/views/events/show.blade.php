@@ -137,7 +137,7 @@
             <div class="card-dark p-4" style="position:sticky;top:90px">
                 <div class="text-center mb-4">
                     <div style="font-size:2.2rem;font-weight:800;color:#6c63ff">
-                        {{ $event->price == 0 ? 'FREE' : '₹'.number_format($event->price) }}
+                        ₹{{ number_format($event->price) }}
                     </div>
                     <div style="color:#8888aa;font-size:.85rem">per ticket</div>
                 </div>

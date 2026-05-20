@@ -297,7 +297,7 @@ class EventSeeder extends Seeder
                 'date'        => now()->addDays(19)->toDateString(),
                 'time'        => '10:00',
                 'location'    => 'IIIT Hyderabad',
-                'price'       => 0,
+                'price'       => 500,
                 'capacity'    => 200,
                 'category'    => 'Technology',
             ],
